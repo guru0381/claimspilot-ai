@@ -365,8 +365,8 @@ body[data-section="home"] .view, body[data-section="try"] .view { max-width: 118
 .layers .grid-cards { margin-top: 12px; }
 .layers .stat { padding: 0; }
 .count[hidden] { display: none; }      /* nothing waiting: no badge */
-.rules { padding: 14px 18px; }
-.rules > * + * { margin-top: 9px; }
+.rules-card { padding: 14px 18px; }
+.rules-card > * + * { margin-top: 9px; }
 .rules-head { display: flex; align-items: center; gap: 12px 16px; flex-wrap: wrap; }
 .rules-head h2 { font-size: 15px; }
 .segmented.across { display: flex; flex-wrap: wrap; }

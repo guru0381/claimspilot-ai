@@ -101,8 +101,7 @@ class LLMReasoner:
         user = prompts.SUMMARIZE.format(
             claim_number=ctx.claim.claim_number, lob=ctx.claim.lob, loss_cause=facts.loss_cause,
             key_facts="\n".join(f"- {f}" for f in facts.key_facts),
-            findings="\n".join(f"- {f.exposure_id} ({f.coverage_code}): {f.determination}. {f.rationale} "
-                               f"[{', '.join(c.clause_id for c in f.citations)}]" for f in findings),
+            findings="\n".join(prompts.render_finding(f) for f in findings),
             flags="\n".join(f"- {f.code}: {f.detail}" for f in flags) or "- none")
         return self.router.structured("summarize", ClaimSummary, system=prompts.SYSTEM, user=user)
 

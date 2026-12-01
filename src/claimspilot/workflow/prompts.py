@@ -8,7 +8,7 @@ from __future__ import annotations
 from ..domain.models import Claim, Exposure
 from ..rag.retriever import Hit
 
-PROMPT_VERSION = "2026-11-16.1"
+PROMPT_VERSION = "2026-11-30.1"
 
 SYSTEM = """You are ClaimsPilot, decision support for licensed property and casualty claims adjusters.
 
@@ -109,7 +109,23 @@ cause of loss: {loss_cause}
 </flags>
 
 One headline sentence, then 3 to 5 short bullets covering what happened, where coverage stands and why, and
-what is missing or needs attention. Do not add facts that are not above."""
+what is missing or needs attention. Do not add facts that are not above.
+
+The policy quotes listed under each finding have already been checked word for word against the policy
+text by the system. Treat them as established; do not question them or comment on what you can or cannot
+verify. Write in the third person, about the claim. Never refer to yourself."""
+
+
+def render_finding(finding) -> str:
+    """A coverage finding as the summary step sees it: the position, the reasoning, and the policy
+    language it rests on, marked as verified so the summary does not second-guess it."""
+    lines = [f"- {finding.exposure_id} ({finding.coverage_code}): {finding.determination}. {finding.rationale}"]
+    verified = [c for c in finding.citations if c.verified]
+    for c in verified:
+        lines.append(f'  verified policy quote, {c.clause_id} ({c.role}): "{c.quote}"')
+    if not verified:
+        lines.append("  no policy quote survived verification, so no firm position is taken")
+    return "\n".join(lines)
 
 QA_SYSTEM = SYSTEM + """
 

@@ -423,7 +423,7 @@ async function viewTry(claimNumber) {
         el("h1", { class: "side-title" }, "Scenarios"),
         el("div", { class: "scenario-list" }, scenarios.map((s) => scenarioCard(s, s.claim === number)))),
       el("div", { class: "try-main" },
-        el("section", { class: "card rules" },
+        el("section", { class: "card rules-card" },
           el("div", { class: "rules-head" }, el("h2", {}, "Whose rules apply"), clientPills),
           clientInfo, clientGlance,
           el("p", { class: "faint" }, "Each client sets where a person must sign. Pick one to run this scenario under its rules, or ",

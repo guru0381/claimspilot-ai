@@ -65,7 +65,7 @@ Without an API key the app still runs end to end on a deterministic rules baseli
 ```bash
 claimspilot review CLM-1006      # one review in the terminal
 claimspilot eval                 # evaluation suites and regression gate
-pytest                           # 77 tests, no network
+pytest                           # 78 tests, no network
 ```
 
 ## Deploy

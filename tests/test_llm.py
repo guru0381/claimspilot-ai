@@ -180,3 +180,15 @@ def test_openai_adapter_wire_format():
     assert wire[2]["tool_calls"][0]["function"]["arguments"] == '{"q": 1}'
     assert captured["tool_choice"] == {"type": "function", "function": {"name": "submit"}}
     assert resp.tool_calls[0].arguments == {"x": 2} and resp.output_tokens == 4
+
+
+def test_the_summary_step_is_given_the_verified_quotes_and_told_they_are_verified(make_llm_service):
+    svc, provider = make_llm_service(script_with({
+        "determination": "not_covered", "confidence": 0.8, "rationale": "Backup through a drain is excluded.",
+        "citations": [{"clause_id": "HO-300:I.X3", "quote": WATER_QUOTE, "role": "excludes"}]}))
+    review = svc.review("CLM-2002")
+    assert review.primary.citations and review.primary.citations[0].verified
+    summary_call = next(c for c in provider.calls if "claim summary an adjuster sees first" in c["messages"][0].content)
+    prompt = summary_call["messages"][0].content
+    assert f'verified policy quote, HO-300:I.X3 (excludes): "{WATER_QUOTE}"' in prompt
+    assert "already been checked word for word" in prompt and "Never refer to yourself" in prompt
