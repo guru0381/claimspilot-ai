@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ClaimsPilot AI: a claims copilot that waits for a signature</title>
+  <meta name="description" content="A governed claims copilot. It reads a claim file, finds the policy language, takes a coverage position with verified quotes and proposes next steps. A person signs every action.">
+  <link rel="stylesheet" href="/ui/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-name">ClaimsPilot <span class="brand-ai">AI</span></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Sections">
+      <a data-section="home" href="#/">Overview</a>
+      <a data-section="try" href="#/try">Try a claim</a>
+      <a data-section="console" href="#/claims">Console <span class="count" id="console-count" hidden></span></a>
+    </nav>
+    <span class="mode" id="mode-chip"></span>
+  </header>
+
+  <div class="subbar" id="subbar" hidden>
+    <nav class="tabs" id="tabs" aria-label="Console sections">
+      <button data-view="claims" class="tab">Claims</button>
+      <button data-view="approvals" class="tab">Approvals <span class="count" id="pending-count" hidden></span></button>
+      <button data-view="alerts" class="tab">Alerts <span class="count" id="alert-count" hidden></span></button>
+      <button data-view="workflow" class="tab">Workflow</button>
+      <button data-view="traces" class="tab">Traces</button>
+      <button data-view="evaluation" class="tab">Evaluation</button>
+      <button data-view="guardrails" class="tab">Guardrails</button>
+    </nav>
+    <div class="subbar-right">
+      <label class="user-select">
+        <span class="visually-hidden">Client</span>
+        <select id="client-select" aria-label="Client workflow profile" title="Client whose workflow profile governs reviews"></select>
+      </label>
+      <label class="user-select">
+        <span class="visually-hidden">Signed in as</span>
+        <select id="user-select" aria-label="Signed in as"></select>
+      </label>
+    </div>
+  </div>
+
+  <main id="view" class="view" tabindex="-1"></main>
+  <footer class="footer">
+    <div id="footer-links" class="footer-links"></div>
+    <div>Reasoner: <span class="system-chip" id="system-chip" title="Reasoner in use"></span></div>
+  </footer>
+
+  <div id="modal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <button class="modal-close" id="modal-close" aria-label="Close">&times;</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+  <div id="toast" class="toast" hidden role="status"></div>
+
+  <script src="/ui/core.js"></script>
+  <script src="/ui/console.js"></script>
+  <script src="/ui/guide.js"></script>
+  <script src="/ui/main.js"></script>
+</body>
+</html>

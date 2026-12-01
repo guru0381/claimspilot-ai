@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" width="1520" height="940" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="12">
+<rect width="760" height="470" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b9b8ad"/></marker></defs>
+<text x="24" y="34" font-size="17" font-weight="700" fill="#1b2420">Each client decides where a person steps in</text>
+<text x="24" y="55" fill="#5a665f">Four control points are configurable per client and per risk. The fifth is always on.</text>
+<path d="M174 78H730.0" fill="none" stroke="#b9b8ad" stroke-width="1.4" marker-end="url(#a)"/>
+<text x="24" y="82" fill="#5a665f">A review runs left to right</text>
+<rect x="24" y="96" width="712.0" height="34" fill="#f5f4ef"/>
+<text x="34" y="118" font-weight="700" fill="#1b2420">Control point</text>
+<text x="230.2" y="118" text-anchor="middle" font-weight="700" fill="#1b2420">Intake screening</text>
+<text x="342.59999999999997" y="118" text-anchor="middle" font-weight="700" fill="#1b2420">Facts of loss</text>
+<text x="455.0" y="118" text-anchor="middle" font-weight="700" fill="#1b2420">Coverage position</text>
+<text x="567.4000000000001" y="118" text-anchor="middle" font-weight="700" fill="#1b2420">SIU referral</text>
+<text x="679.8000000000001" y="118" text-anchor="middle" font-weight="700" fill="#1b2420">Activities</text>
+<text x="34" y="157" fill="#5a665f">Work done before it</text>
+<text x="230.2" y="150" text-anchor="middle" fill="#1b2420">file screened,</text><text x="230.2" y="165" text-anchor="middle" fill="#1b2420">rules checked</text>
+<text x="342.59999999999997" y="150" text-anchor="middle" fill="#1b2420">model extracts</text><text x="342.59999999999997" y="165" text-anchor="middle" fill="#1b2420">facts</text>
+<text x="455.0" y="150" text-anchor="middle" fill="#1b2420">clauses found,</text><text x="455.0" y="165" text-anchor="middle" fill="#1b2420">analysed, verified</text>
+<text x="567.4000000000001" y="150" text-anchor="middle" fill="#1b2420">fraud indicators</text><text x="567.4000000000001" y="165" text-anchor="middle" fill="#1b2420">counted</text>
+<text x="679.8000000000001" y="150" text-anchor="middle" fill="#1b2420">playbook</text><text x="679.8000000000001" y="165" text-anchor="middle" fill="#1b2420">proposes steps</text>
+<path d="M24 178H736.0" stroke="#e6e5de" stroke-width="1"/>
+<text x="34" y="205" fill="#5a665f">What the person can do</text>
+<text x="230.2" y="198" text-anchor="middle" fill="#1b2420">continue</text><text x="230.2" y="213" text-anchor="middle" fill="#1b2420">or stop</text>
+<text x="342.59999999999997" y="198" text-anchor="middle" fill="#1b2420">correct</text><text x="342.59999999999997" y="213" text-anchor="middle" fill="#1b2420">the facts</text>
+<text x="455.0" y="198" text-anchor="middle" fill="#1b2420">confirm or</text><text x="455.0" y="213" text-anchor="middle" fill="#1b2420">overrule</text>
+<text x="567.4000000000001" y="198" text-anchor="middle" fill="#1b2420">confirm or</text><text x="567.4000000000001" y="213" text-anchor="middle" fill="#1b2420">decline</text>
+<text x="679.8000000000001" y="198" text-anchor="middle" fill="#1b2420">approve or</text><text x="679.8000000000001" y="213" text-anchor="middle" fill="#1b2420">reject each</text>
+<path d="M24 226H736.0" stroke="#e6e5de" stroke-width="1"/>
+<text x="24" y="242" font-size="11" font-weight="700" letter-spacing=".6" fill="#5a665f">CLIENT PROFILES</text>
+<text x="34" y="272" font-weight="700" fill="#1b2420">Harborline Mutual</text><text x="34" y="287" fill="#5a665f">balanced</text>
+<rect x="191.2" y="265" width="78" height="24" rx="12" fill="#e3ecf7" stroke="#e3ecf7" stroke-width="1.2"/>
+<text x="230.2" y="281.5" text-anchor="middle" font-weight="600" fill="#2c5282">Alert</text>
+<rect x="303.59999999999997" y="265" width="78" height="24" rx="12" fill="#ffffff" stroke="#b9b8ad" stroke-width="1.2"/>
+<text x="342.59999999999997" y="281.5" text-anchor="middle" font-weight="600" fill="#5a665f">Automatic</text>
+<rect x="416.0" y="265" width="78" height="24" rx="12" fill="#fbefd3" stroke="#fbefd3" stroke-width="1.2"/>
+<text x="455.0" y="281.5" text-anchor="middle" font-weight="600" fill="#8a5a00">Approval</text>
+<rect x="528.4000000000001" y="265" width="78" height="24" rx="12" fill="#fbefd3" stroke="#fbefd3" stroke-width="1.2"/>
+<text x="567.4000000000001" y="281.5" text-anchor="middle" font-weight="600" fill="#8a5a00">Approval</text>
+<rect x="640.8000000000001" y="265" width="78" height="24" rx="12" fill="#fbefd3" stroke="#fbefd3" stroke-width="1.2"/>
+<text x="679.8000000000001" y="281.5" text-anchor="middle" font-weight="600" fill="#8a5a00">Approval</text>
+<path d="M24 302H736.0" stroke="#e6e5de" stroke-width="1"/>
+<text x="34" y="322" font-weight="700" fill="#1b2420">Northgate Specialty</text><text x="34" y="337" fill="#5a665f">conservative</text>
+<rect x="191.2" y="315" width="78" height="24" rx="12" fill="#fbefd3" stroke="#fbefd3" stroke-width="1.2"/>
+<text x="230.2" y="331.5" text-anchor="middle" font-weight="600" fill="#8a5a00">Approval</text>
+<rect x="303.59999999999997" y="315" width="78" height="24" rx="12" fill="#fbefd3" stroke="#fbefd3" stroke-width="1.2"/>
+<text x="342.59999999999997" y="331.5" text-anchor="middle" font-weight="600" fill="#8a5a00">Approval</text>
+<rect x="416.0" y="315" width="78" height="24" rx="12" fill="#fbefd3" stroke="#fbefd3" stroke-width="1.2"/>
+<text x="455.0" y="331.5" text-anchor="middle" font-weight="600" fill="#8a5a00">Approval</text>
+<rect x="528.4000000000001" y="315" width="78" height="24" rx="12" fill="#fbefd3" stroke="#fbefd3" stroke-width="1.2"/>
+<text x="567.4000000000001" y="331.5" text-anchor="middle" font-weight="600" fill="#8a5a00">Approval</text>
+<rect x="640.8000000000001" y="315" width="78" height="24" rx="12" fill="#fbefd3" stroke="#fbefd3" stroke-width="1.2"/>
+<text x="679.8000000000001" y="331.5" text-anchor="middle" font-weight="600" fill="#8a5a00">Approval</text>
+<path d="M24 352H736.0" stroke="#e6e5de" stroke-width="1"/>
+<text x="34" y="372" font-weight="700" fill="#1b2420">Quickline Direct</text><text x="34" y="387" fill="#5a665f">fast track</text>
+<rect x="191.2" y="365" width="78" height="24" rx="12" fill="#ffffff" stroke="#b9b8ad" stroke-width="1.2"/>
+<text x="230.2" y="381.5" text-anchor="middle" font-weight="600" fill="#5a665f">Automatic</text>
+<rect x="303.59999999999997" y="365" width="78" height="24" rx="12" fill="#ffffff" stroke="#b9b8ad" stroke-width="1.2"/>
+<text x="342.59999999999997" y="381.5" text-anchor="middle" font-weight="600" fill="#5a665f">Automatic</text>
+<rect x="416.0" y="365" width="78" height="24" rx="12" fill="#fbefd3" stroke="#fbefd3" stroke-width="1.2"/>
+<text x="455.0" y="381.5" text-anchor="middle" font-weight="600" fill="#8a5a00">Approval</text>
+<rect x="528.4000000000001" y="365" width="78" height="24" rx="12" fill="#e3ecf7" stroke="#e3ecf7" stroke-width="1.2"/>
+<text x="567.4000000000001" y="381.5" text-anchor="middle" font-weight="600" fill="#2c5282">Alert</text>
+<rect x="640.8000000000001" y="365" width="78" height="24" rx="12" fill="#fbefd3" stroke="#fbefd3" stroke-width="1.2"/>
+<text x="679.8000000000001" y="381.5" text-anchor="middle" font-weight="600" fill="#8a5a00">Approval</text>
+<path d="M24 402H736.0" stroke="#e6e5de" stroke-width="1"/>
+<rect x="626.6" y="96" width="106.4" height="306" rx="8" fill="none" stroke="#2f6fdb" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="24" y="428" fill="#5a665f"><tspan font-weight="700" fill="#1b2420">Automatic</tspan>: the review carries on.   <tspan font-weight="700" fill="#1b2420">Alert</tspan>: it carries on and someone is told.   <tspan font-weight="700" fill="#1b2420">Approval</tspan>: it waits for a named role.</text>
+<text x="24" y="447" fill="#5a665f">Each rule can be conditional: by line of business, estimate, coverage position, confidence, flags or model fallback.</text>
+<text x="24" y="466" fill="#5a665f">Dashed column: approval of the proposed activities cannot be switched off by any client.</text>
+</svg>

@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1050" width="3200" height="2100" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="16" fill="#1d1d1f" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><pattern id="g1" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#efefef" stroke-width="1"/></pattern><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7ea6e8"/></marker><marker id="v" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8468d4"/></marker></defs>
+<rect width="1600" height="1050" fill="#ffffff"/><rect width="1600" height="1050" fill="url(#g1)"/>
+<text x="60" y="44" font-size="24" font-weight="700">ClaimsPilot AI: how a review runs, and where people step in</text>
+<rect x="1010" y="28" width="16" height="16" rx="3" fill="#def5dc" stroke="#2e7d4f" stroke-width="1.4"/>
+<text x="1033" y="41" text-anchor="start" font-size="14" fill="#1d1d1f">Agent step</text>
+<rect x="1150" y="28" width="16" height="16" rx="3" fill="#fde6bd" stroke="#d9952b" stroke-width="1.4"/>
+<text x="1173" y="41" text-anchor="start" font-size="14" fill="#1d1d1f">Control point</text>
+<rect x="1290" y="28" width="16" height="16" rx="3" fill="#e7defb" stroke="#8468d4" stroke-width="1.4"/>
+<text x="1313" y="41" text-anchor="start" font-size="14" fill="#1d1d1f">Person</text>
+<rect x="1430" y="28" width="16" height="16" rx="3" fill="#cfe0fb" stroke="#7ea6e8" stroke-width="1.4"/>
+<text x="1453" y="41" text-anchor="start" font-size="14" fill="#1d1d1f">Platform</text>
+<rect x="60" y="330" width="1480" height="270" fill="#ffffff" fill-opacity="0.85" stroke="#4fae8e" stroke-width="1.8" stroke-dasharray="4 6"/>
+<text x="190" y="352" text-anchor="start" font-size="13" fill="#4a7f6c">Review workflow (one LangGraph state machine)</text>
+<rect x="60" y="800" width="1480" height="212" rx="4" fill="#ffffff" fill-opacity="0.85" stroke="#9a9a9a" stroke-width="1.4" stroke-dasharray="4 6"/>
+<text x="74" y="822" text-anchor="start" font-size="13" fill="#555555">Shared components the steps use</text>
+<path d="M172 150V190" fill="none" stroke="#7ea6e8" stroke-width="1.7" marker-end="url(#a)"/>
+<path d="M172 260V420" fill="none" stroke="#7ea6e8" stroke-width="1.7" marker-end="url(#a)"/>
+<path d="M262 465H284" fill="none" stroke="#7ea6e8" stroke-width="1.7" marker-end="url(#a)"/>
+<path d="M374 465H396" fill="none" stroke="#7ea6e8" stroke-width="1.7" marker-end="url(#a)"/>
+<path d="M576 465H598" fill="none" stroke="#7ea6e8" stroke-width="1.7" marker-end="url(#a)"/>
+<path d="M688 465H710" fill="none" stroke="#7ea6e8" stroke-width="1.7" marker-end="url(#a)"/>
+<path d="M890 465H912" fill="none" stroke="#7ea6e8" stroke-width="1.7" marker-end="url(#a)"/>
+<path d="M1002 465H1024" fill="none" stroke="#7ea6e8" stroke-width="1.7" marker-end="url(#a)"/>
+<path d="M1204 465H1226" fill="none" stroke="#7ea6e8" stroke-width="1.7" marker-end="url(#a)"/>
+<path d="M1316 465H1338" fill="none" stroke="#7ea6e8" stroke-width="1.7" marker-end="url(#a)"/>
+<path d="M690 170V385" fill="none" stroke="#7ea6e8" stroke-width="1.7"/>
+<path d="M329 385H1271" fill="none" stroke="#7ea6e8" stroke-width="1.7"/>
+<path d="M329 385V420" fill="none" stroke="#7ea6e8" stroke-width="1.7" marker-end="url(#a)"/>
+<path d="M329 510V630" fill="none" stroke="#d9952b" stroke-width="1.7"/>
+<path d="M643 385V420" fill="none" stroke="#7ea6e8" stroke-width="1.7" marker-end="url(#a)"/>
+<path d="M643 510V630" fill="none" stroke="#d9952b" stroke-width="1.7"/>
+<path d="M957 385V420" fill="none" stroke="#7ea6e8" stroke-width="1.7" marker-end="url(#a)"/>
+<path d="M957 510V630" fill="none" stroke="#d9952b" stroke-width="1.7"/>
+<path d="M1271 385V420" fill="none" stroke="#7ea6e8" stroke-width="1.7" marker-end="url(#a)"/>
+<path d="M1271 510V630" fill="none" stroke="#d9952b" stroke-width="1.7"/>
+<path d="M195 630H1271" fill="none" stroke="#d9952b" stroke-width="1.7"/>
+<path d="M195 630V660" fill="none" stroke="#d9952b" stroke-width="1.7" marker-end="url(#a)"/>
+<path d="M680 630V660" fill="none" stroke="#d9952b" stroke-width="1.7" marker-end="url(#a)"/>
+<path d="M800 705H880" fill="none" stroke="#8468d4" stroke-width="1.7" marker-end="url(#v)"/>
+<path d="M1140 705H1220" fill="none" stroke="#8468d4" stroke-width="1.7" marker-end="url(#v)"/>
+<path d="M1400 660V600" fill="none" stroke="#8468d4" stroke-width="1.7" marker-end="url(#v)"/>
+<path d="M1428 420V290" fill="none" stroke="#7ea6e8" stroke-width="1.7" marker-end="url(#a)"/>
+<path d="M1428 200V150" fill="none" stroke="#8468d4" stroke-width="1.7" marker-end="url(#v)"/>
+<path d="M72 600V800" fill="none" stroke="#9a9a9a" stroke-width="1.7" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<rect x="82" y="70" width="180" height="80" rx="5" fill="#e7defb" stroke="#8468d4" stroke-width="1.6"/>
+<text x="172.0" y="103.62" text-anchor="middle" font-size="16" font-weight="600">Adjuster workspace</text>
+<text x="172.0" y="124.62" text-anchor="middle" font-size="13" fill="#555555">web UI</text>
+<rect x="82" y="190" width="180" height="70" rx="5" fill="#cfe0fb" stroke="#7ea6e8" stroke-width="1.6"/>
+<text x="172.0" y="218.62" text-anchor="middle" font-size="16" font-weight="600">API</text>
+<text x="172.0" y="239.62" text-anchor="middle" font-size="13" fill="#555555">role checks</text>
+<rect x="560" y="80" width="260" height="90" rx="5" fill="#cfe0fb" stroke="#7ea6e8" stroke-width="1.6"/>
+<text x="690.0" y="109.62" text-anchor="middle" font-size="16" font-weight="600">Client workflow profile</text>
+<text x="690.0" y="130.62" text-anchor="middle" font-size="13" fill="#555555">rules per control point,</text>
+<text x="690.0" y="148.62" text-anchor="middle" font-size="13" fill="#555555">set by each carrier</text>
+<text x="705" y="290" text-anchor="start" font-size="13" fill="#555555">At each control point the profile answers:</text>
+<text x="705" y="310" text-anchor="start" font-size="13" fill="#555555">automatic, alert, or approval by a named role?</text>
+<rect x="1338" y="200" width="180" height="90" rx="5" fill="#e7defb" stroke="#8468d4" stroke-width="1.6"/>
+<text x="1428.0" y="229.62" text-anchor="middle" font-size="16" font-weight="600">Activity approval</text>
+<text x="1428.0" y="250.62" text-anchor="middle" font-size="13" fill="#555555">always on, role-checked,</text>
+<text x="1428.0" y="268.62" text-anchor="middle" font-size="13" fill="#555555">one decision per action</text>
+<rect x="1338" y="70" width="180" height="80" rx="5" fill="#cfe0fb" stroke="#7ea6e8" stroke-width="1.6"/>
+<text x="1428.0" y="103.62" text-anchor="middle" font-size="16" font-weight="600">Claim record</text>
+<text x="1428.0" y="124.62" text-anchor="middle" font-size="13" fill="#555555">only approved actions</text>
+<rect x="82" y="420" width="180" height="90" rx="5" fill="#def5dc" stroke="#2e7d4f" stroke-width="1.6"/>
+<text x="172.0" y="449.62" text-anchor="middle" font-size="16" font-weight="600">Screen and check</text>
+<text x="172.0" y="470.62" text-anchor="middle" font-size="13" fill="#555555">mask PII, block injected</text>
+<text x="172.0" y="488.62" text-anchor="middle" font-size="13" fill="#555555">text, run the rules</text>
+<rect x="396" y="420" width="180" height="90" rx="5" fill="#def5dc" stroke="#2e7d4f" stroke-width="1.6"/>
+<text x="486.0" y="449.62" text-anchor="middle" font-size="16" font-weight="600">Extract facts</text>
+<text x="486.0" y="470.62" text-anchor="middle" font-size="13" fill="#555555">model call,</text>
+<text x="486.0" y="488.62" text-anchor="middle" font-size="13" fill="#555555">typed output</text>
+<rect x="710" y="420" width="180" height="90" rx="5" fill="#def5dc" stroke="#2e7d4f" stroke-width="1.6"/>
+<text x="800.0" y="449.62" text-anchor="middle" font-size="16" font-weight="600">Find and analyze</text>
+<text x="800.0" y="470.62" text-anchor="middle" font-size="13" fill="#555555">retrieve clauses, coverage</text>
+<text x="800.0" y="488.62" text-anchor="middle" font-size="13" fill="#555555">call, verify citations</text>
+<rect x="1024" y="420" width="180" height="90" rx="5" fill="#def5dc" stroke="#2e7d4f" stroke-width="1.6"/>
+<text x="1114.0" y="449.62" text-anchor="middle" font-size="16" font-weight="600">Assess risk</text>
+<text x="1114.0" y="470.62" text-anchor="middle" font-size="13" fill="#555555">count fraud-referral</text>
+<text x="1114.0" y="488.62" text-anchor="middle" font-size="13" fill="#555555">indicators</text>
+<rect x="1338" y="420" width="180" height="90" rx="5" fill="#def5dc" stroke="#2e7d4f" stroke-width="1.6"/>
+<text x="1428.0" y="449.62" text-anchor="middle" font-size="16" font-weight="600">Decide and plan</text>
+<text x="1428.0" y="470.62" text-anchor="middle" font-size="13" fill="#555555">policy override, playbook,</text>
+<text x="1428.0" y="488.62" text-anchor="middle" font-size="13" fill="#555555">summary</text>
+<polygon points="284,465 329,420 374,465 329,510" fill="#fde6bd" stroke="#d9952b" stroke-width="1.8"/>
+<text x="329" y="470" text-anchor="middle" font-size="13" font-weight="600">Intake</text>
+<polygon points="598,465 643,420 688,465 643,510" fill="#fde6bd" stroke="#d9952b" stroke-width="1.8"/>
+<text x="643" y="470" text-anchor="middle" font-size="13" font-weight="600">Facts</text>
+<polygon points="912,465 957,420 1002,465 957,510" fill="#fde6bd" stroke="#d9952b" stroke-width="1.8"/>
+<text x="957" y="470" text-anchor="middle" font-size="13" font-weight="600">Coverage</text>
+<polygon points="1226,465 1271,420 1316,465 1271,510" fill="#fde6bd" stroke="#d9952b" stroke-width="1.8"/>
+<text x="1271" y="470" text-anchor="middle" font-size="13" font-weight="600">Referral</text>
+<text x="1438" y="322" text-anchor="start" font-size="13" fill="#555555">proposed activities</text>
+<text x="262" y="622" text-anchor="middle" font-size="13" fill="#d9952b" font-weight="600">alert</text>
+<text x="350" y="622" text-anchor="start" font-size="13" fill="#d9952b" font-weight="600">approval: the review stops here and waits</text>
+<rect x="90" y="660" width="210" height="90" rx="5" fill="#cfe0fb" stroke="#7ea6e8" stroke-width="1.6"/>
+<text x="195.0" y="689.62" text-anchor="middle" font-size="16" font-weight="600">Alerts inbox</text>
+<text x="195.0" y="710.62" text-anchor="middle" font-size="13" fill="#555555">someone is told,</text>
+<text x="195.0" y="728.62" text-anchor="middle" font-size="13" fill="#555555">the review carries on</text>
+<rect x="560" y="660" width="240" height="90" rx="5" fill="#cfe0fb" stroke="#7ea6e8" stroke-width="1.6"/>
+<text x="680.0" y="689.62" text-anchor="middle" font-size="16" font-weight="600">Review paused</text>
+<text x="680.0" y="710.62" text-anchor="middle" font-size="13" fill="#555555">work so far is saved</text>
+<text x="680.0" y="728.62" text-anchor="middle" font-size="13" fill="#555555">as a checkpoint</text>
+<rect x="880" y="660" width="260" height="90" rx="5" fill="#e7defb" stroke="#8468d4" stroke-width="2.2"/>
+<text x="1010.0" y="689.62" text-anchor="middle" font-size="16" font-weight="600">A person decides</text>
+<text x="1010.0" y="710.62" text-anchor="middle" font-size="13" fill="#555555">approve, correct the facts,</text>
+<text x="1010.0" y="728.62" text-anchor="middle" font-size="13" fill="#555555">overrule, decline, or stop</text>
+<rect x="1220" y="660" width="240" height="90" rx="5" fill="#cfe0fb" stroke="#7ea6e8" stroke-width="1.6"/>
+<text x="1340.0" y="689.62" text-anchor="middle" font-size="16" font-weight="600">Restore and resume</text>
+<text x="1340.0" y="710.62" text-anchor="middle" font-size="13" fill="#555555">continues after that point,</text>
+<text x="1340.0" y="728.62" text-anchor="middle" font-size="13" fill="#555555">no model call repeated</text>
+<text x="1010" y="772" text-anchor="middle" font-size="13" fill="#555555">stop: the review ends and nothing is proposed</text>
+<text x="1412" y="636" text-anchor="start" font-size="13" fill="#555555">back into the workflow</text>
+<rect x="90" y="868" width="190" height="90" rx="5" fill="#cfe0fb" stroke="#7ea6e8" stroke-width="1.6"/>
+<text x="185.0" y="897.62" text-anchor="middle" font-size="16" font-weight="600">Guardrails</text>
+<text x="185.0" y="918.62" text-anchor="middle" font-size="13" fill="#555555">PII vault, injection screen,</text>
+<text x="185.0" y="936.62" text-anchor="middle" font-size="13" fill="#555555">citation verifier</text>
+<rect x="300" y="868" width="170" height="90" rx="5" fill="#def5dc" stroke="#2e7d4f" stroke-width="1.6"/>
+<text x="385.0" y="897.62" text-anchor="middle" font-size="16" font-weight="600">Retriever</text>
+<text x="385.0" y="918.62" text-anchor="middle" font-size="13" fill="#555555">hybrid search, scoped</text>
+<text x="385.0" y="936.62" text-anchor="middle" font-size="13" fill="#555555">to the policy</text>
+<path d="M470 913H490" fill="none" stroke="#7ea6e8" stroke-width="1.7" marker-end="url(#a)"/>
+<rect x="490" y="868" width="175" height="90" rx="5" fill="#f1f1f1" stroke="#9a9a9a" stroke-width="1.6"/>
+<text x="577.5" y="897.62" text-anchor="middle" font-size="16" font-weight="600">Policy library</text>
+<text x="577.5" y="918.62" text-anchor="middle" font-size="13" fill="#555555">forms, endorsements,</text>
+<text x="577.5" y="936.62" text-anchor="middle" font-size="13" fill="#555555">guidelines</text>
+<rect x="695" y="868" width="170" height="90" rx="5" fill="#def5dc" stroke="#2e7d4f" stroke-width="1.6"/>
+<text x="780.0" y="897.62" text-anchor="middle" font-size="16" font-weight="600">Reasoner</text>
+<text x="780.0" y="918.62" text-anchor="middle" font-size="13" fill="#555555">routes each task to a</text>
+<text x="780.0" y="936.62" text-anchor="middle" font-size="13" fill="#555555">model; rules as fallback</text>
+<path d="M865 913H900" fill="none" stroke="#7ea6e8" stroke-width="1.7" marker-end="url(#a)"/>
+<rect x="900" y="846" width="450" height="134" rx="5" fill="#fde6bd" stroke="#f0c382" stroke-width="1.6"/>
+<text x="916" y="871" text-anchor="start" font-size="15" font-weight="600">Claude models, one per task</text>
+<rect x="916" y="884" width="104" height="34" rx="5" fill="#fffaf0" stroke="#e0a85a" stroke-width="1.4"/>
+<text x="968" y="906" text-anchor="middle" font-size="14" font-weight="600">Haiku 5.5</text>
+<text x="1032" y="898" text-anchor="start" font-size="13.5" font-weight="600">extract facts, fraud indicators, summary</text>
+<text x="1032" y="915" text-anchor="start" font-size="12.5" fill="#555555">small and fast, for the high-volume reading steps</text>
+<rect x="916" y="927" width="104" height="34" rx="5" fill="#fffaf0" stroke="#e0a85a" stroke-width="1.4"/>
+<text x="968" y="949" text-anchor="middle" font-size="14" font-weight="600">Sonnet 5.5</text>
+<text x="1032" y="941" text-anchor="start" font-size="13.5" font-weight="600">coverage analysis, Q&amp;A agent</text>
+<text x="1032" y="958" text-anchor="start" font-size="12.5" fill="#555555">stronger reasoning, where the judgement is made</text>
+<path d="M1380 872V950A70 12 0 0 0 1520 950V872" fill="#cfe0fb" stroke="#7ea6e8" stroke-width="1.6"/>
+<ellipse cx="1450" cy="872" rx="70" ry="12" fill="#cfe0fb" stroke="#7ea6e8" stroke-width="1.6"/>
+<text x="1450" y="914" text-anchor="middle" font-weight="600">Store</text>
+<text x="1450" y="934" text-anchor="middle" font-size="13" fill="#555555">checkpoints, traces</text>
+<path d="M262 225H300" fill="none" stroke="#7ea6e8" stroke-width="1.7" marker-end="url(#a)"/><rect x="300" y="185" width="215" height="80" rx="5" fill="#def5dc" stroke="#2e7d4f" stroke-width="1.6"/><text x="407.5" y="213" text-anchor="middle" font-size="16" font-weight="600">Q&amp;A agent</text><text x="407.5" y="233" text-anchor="middle" font-size="13" fill="#555555">read-only tools, cited answers;</text><text x="407.5" y="251" text-anchor="middle" font-size="13" fill="#555555">can only propose an activity</text><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpiNGU1YmQ3YS02OWU5LTQ4NjAtOTE2OC1jODg2MGJhOWZiZmUAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaPhRWbvL/FYN9afeCWBPdKYAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo4ZTdlYjlkYi1iYWM2LTRhZmEtOTE5Ny1jNTRkYmE1NjJmM2ZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoFr1eDtEtFiVUT+61fOB4fQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggQLJmcuQKK7pcnFaI/exGkLJEKqYNjrM3CocyYpaf556kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaEhHrmMOBx7qXcFHtMOj8BUAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYILIBVLHPHucPoarX3McEFs0FT9rs2W/OnzwhvDazYQRJZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GT4zZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmI0ZTViZDdhLTY5ZTktNDg2MC05MTY4LWM4ODYwYmE5ZmJmZS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjM5NDA0MjZlLTM0NzYtNDQ1Mi04OTdlLTcyODM1NmUwN2I2ZHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBAsmZy5AorulycVoj97EaQskQqpg2OszcKhzJilp/nnqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggUBj5957D6kIDMclkhM/WP3gnsInGg2IwyWrjxgwPp5aiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg6F1sZkakG/hBCaBMQdoTo+ksP7vA1GrOhLsOX+FVVEV0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQOEzLsWsCZWJgchTrZSl7VWIsMGbus7aBsgVcpmBtSmyke8hwisEoJa4RMEKfuELOFdSu35svcN3DZqjAVmPAU4=</c2pa:manifest></metadata></svg>

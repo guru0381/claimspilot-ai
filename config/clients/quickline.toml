@@ -1,0 +1,39 @@
+# Fast-track profile. A high-volume personal lines carrier that wants adjusters to see
+# the review immediately and be interrupted only for the largest losses.
+id = "quickline"
+name = "Quickline Direct"
+description = "Fast track: reviews run straight through; only large losses wait for a supervisor."
+
+[[checkpoints]]
+stage = "coverage"
+mode = "notify"
+label = "Potential coverage issue"
+[checkpoints.when]
+determination = ["not_covered"]
+
+[[checkpoints]]
+stage = "coverage"
+mode = "approve"
+approver_role = "Claims Supervisor"
+label = "Large loss"
+[checkpoints.when]
+estimate_over = 50000
+
+[[checkpoints]]
+stage = "referral"
+mode = "notify"
+label = "SIU referral criteria met"
+
+[[alerts]]
+name = "Text addressed to an AI was found"
+severity = "critical"
+notify_role = "Claims Supervisor"
+[alerts.when]
+flags_any = ["prompt_injection"]
+
+[[alerts]]
+name = "Review ran in degraded mode"
+severity = "warning"
+notify_role = "Claims Supervisor"
+[alerts.when]
+degraded = true

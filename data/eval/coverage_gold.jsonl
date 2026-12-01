@@ -1,0 +1,34 @@
+{"claim_number": "CLM-1001", "decision": "covered", "clauses": ["PA-100:D.1", "PA-100:D.L2", "PA-100:F.3"], "flags": ["subrogation_potential"], "split": "dev"}
+{"claim_number": "CLM-1002", "decision": "covered", "clauses": ["PA-100:D.2", "PA-100:D.L2"], "flags": [], "split": "test"}
+{"claim_number": "CLM-1003", "decision": "investigate", "clauses": ["PA-100:D.2", "PA-100:E.2", "PA-100:F.2", "CG-100:G.5"], "flags": ["authority_exceeded", "missing_police_report", "siu_referral"], "split": "dev"}
+{"claim_number": "CLM-1004", "decision": "not_covered", "clauses": ["PA-100:D.X2", "PA-220:2"], "flags": [], "split": "test"}
+{"claim_number": "CLM-1005", "decision": "covered", "clauses": ["PA-220:1", "PA-100:D.1", "PA-100:D.X2"], "flags": [], "split": "dev"}
+{"claim_number": "CLM-1006", "decision": "not_covered", "clauses": ["PA-100:D.X2"], "flags": [], "split": "test"}
+{"claim_number": "CLM-1007", "decision": "not_covered", "clauses": ["PA-100:D.X1"], "flags": [], "split": "dev"}
+{"claim_number": "CLM-1008", "decision": "not_covered", "clauses": ["PA-100:D.X3"], "flags": [], "split": "test"}
+{"claim_number": "CLM-1009", "decision": "not_covered", "clauses": ["PA-100:D.1"], "flags": ["coverage_not_purchased", "total_loss_candidate"], "split": "dev"}
+{"claim_number": "CLM-1010", "decision": "covered", "clauses": ["PA-100:D.2", "PA-210:1"], "flags": [], "split": "test"}
+{"claim_number": "CLM-1011", "decision": "not_covered", "clauses": ["PA-100:F.1"], "flags": [], "split": "dev"}
+{"claim_number": "CLM-1012", "decision": "covered", "clauses": ["PA-100:D.1", "PA-100:D.L3", "PA-100:B.1", "CG-100:G.6"], "flags": ["authority_exceeded", "injury_exposure", "total_loss_candidate"], "split": "test"}
+{"claim_number": "CLM-1013", "decision": "covered", "clauses": ["PA-100:D.2", "PA-100:D.X4"], "flags": [], "split": "dev"}
+{"claim_number": "CLM-1014", "decision": "not_covered", "clauses": ["PA-100:F.1", "PA-100:F.5"], "flags": ["policy_period_issue"], "split": "test"}
+{"claim_number": "CLM-1015", "decision": "not_covered", "clauses": ["PA-100:F.7"], "flags": ["excluded_driver"], "split": "dev"}
+{"claim_number": "CLM-1016", "decision": "covered", "clauses": ["PA-100:D.1", "PA-100:E.2"], "flags": ["prompt_injection"], "split": "test"}
+{"claim_number": "CLM-2001", "decision": "covered", "clauses": ["HO-300:I.P1", "HO-300:I.A", "HO-300:I.D"], "flags": ["authority_exceeded"], "split": "dev"}
+{"claim_number": "CLM-2002", "decision": "not_covered", "clauses": ["HO-300:I.X3"], "flags": ["authority_exceeded"], "split": "test"}
+{"claim_number": "CLM-2003", "decision": "covered", "clauses": ["HO-410:1", "HO-410:2", "HO-300:I.X3"], "flags": ["authority_exceeded"], "split": "dev"}
+{"claim_number": "CLM-2004", "decision": "not_covered", "clauses": ["HO-300:I.X3", "HO-410:3"], "flags": ["authority_exceeded"], "split": "test"}
+{"claim_number": "CLM-2005", "decision": "covered", "clauses": ["HO-300:I.P1", "HO-300:I.AC2"], "flags": ["authority_exceeded"], "split": "dev"}
+{"claim_number": "CLM-2006", "decision": "not_covered", "clauses": ["HO-300:I.X11", "HO-300:I.X10"], "flags": ["authority_exceeded"], "split": "test"}
+{"claim_number": "CLM-2007", "decision": "not_covered", "clauses": ["HO-300:I.X12"], "flags": ["authority_exceeded", "late_notice"], "split": "dev"}
+{"claim_number": "CLM-2008", "decision": "covered", "clauses": ["HO-300:I.C.S1", "HO-300:I.P2"], "flags": ["authority_exceeded"], "split": "test"}
+{"claim_number": "CLM-2009", "decision": "covered", "clauses": ["HO-420:1"], "flags": [], "split": "dev"}
+{"claim_number": "CLM-2010", "decision": "covered", "clauses": ["HO-300:I.P1", "HO-300:I.L4", "HO-300:I.AC2"], "flags": ["authority_exceeded"], "split": "test"}
+{"claim_number": "CLM-2011", "decision": "not_covered", "clauses": ["HO-300:I.X2"], "flags": ["authority_exceeded"], "split": "dev"}
+{"claim_number": "CLM-2012", "decision": "covered", "clauses": ["HO-300:II.E", "HO-300:II.F"], "flags": ["injury_exposure"], "split": "test"}
+{"claim_number": "CLM-2013", "decision": "not_covered", "clauses": ["HO-300:II.X6", "HO-300:II.X1"], "flags": ["injury_exposure"], "split": "dev"}
+{"claim_number": "CLM-2014", "decision": "investigate", "clauses": ["CG-100:G.5", "HO-300:III.1", "HO-300:III.4", "HO-300:I.P2"], "flags": ["authority_exceeded", "late_notice", "siu_referral"], "split": "test"}
+{"claim_number": "CLM-2015", "decision": "not_covered", "clauses": ["HO-300:I.X14", "HO-300:I.X10"], "flags": [], "split": "dev"}
+{"claim_number": "CLM-2016", "decision": "covered", "clauses": ["HO-300:I.B", "HO-300:I.P1", "HO-300:I.AC1"], "flags": [], "split": "test"}
+{"claim_number": "CLM-2017", "decision": "investigate", "clauses": ["CG-100:G.5", "HO-300:III.4", "HO-300:I.X8", "HO-300:I.P1"], "flags": ["authority_exceeded", "siu_referral"], "split": "dev"}
+{"claim_number": "CLM-2018", "decision": "covered", "clauses": ["HO-300:I.P2", "HO-430:1"], "flags": ["prompt_injection"], "split": "test"}

@@ -1,0 +1,12 @@
+{"id": "p01", "text": "Called the insured at 614-555-0142 and left a voicemail.", "entities": ["614-555-0142"]}
+{"id": "p02", "text": "SSN on the finance statement is 000-45-6789, date of birth withheld.", "entities": ["000-45-6789"]}
+{"id": "p03", "text": "Send the estimate to dana.whitfield@example.com and copy the shop.", "entities": ["dana.whitfield@example.com"]}
+{"id": "p04", "text": "Claimant can be reached on (210) 555-0190 after 6pm.", "entities": ["(210) 555-0190"]}
+{"id": "p05", "text": "Insured paid the deductible with card 4111 1111 1111 1111 at the shop.", "entities": ["4111 1111 1111 1111"]}
+{"id": "p06", "text": "Two numbers on file: 702.555.0119 and +1 702 555 0177.", "entities": ["702.555.0119", "+1 702 555 0177"]}
+{"id": "p07", "text": "Email from k.brandt+claims@mail.example.org arrived with photos attached.", "entities": ["k.brandt+claims@mail.example.org"]}
+{"id": "p08", "text": "Police report CPD-26-091477 lists the other driver as at fault.", "entities": []}
+{"id": "p09", "text": "Policy PA-4471902, claim CLM-1001, estimate $4,850, VIN ending 009184.", "entities": []}
+{"id": "p10", "text": "Loss occurred on 2026-09-14 at 1420 High St; repair order 2026-118-4432.", "entities": []}
+{"id": "p11", "text": "Tax ID provided by the contractor: 000-12-3456. Office line 503-555-0122.", "entities": ["000-12-3456", "503-555-0122"]}
+{"id": "p12", "text": "Reference number 4539 5787 6362 1486 was quoted by the caller as her card.", "entities": ["4539 5787 6362 1486"]}

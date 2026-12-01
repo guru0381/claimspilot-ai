@@ -1,0 +1,31 @@
+# Per-task model routing.
+#
+# Each workflow task names the model it runs on, so cheap extraction work does not
+# pay for a frontier model and the coverage analysis does not run on a small one.
+# Change a line here and the next review uses it; nothing else needs to move.
+#
+# Prices are USD per million tokens and are used only for the cost column in traces.
+# They were taken from the provider pricing pages in November 2026 - check them
+# before relying on the cost figures.
+
+[anthropic.tasks]
+extract_facts     = "claude-haiku-5-5"
+assess_indicators = "claude-haiku-5-5"
+summarize         = "claude-haiku-5-5"
+analyze_coverage  = "claude-sonnet-5-5"
+qa_agent          = "claude-sonnet-5-5"
+
+[anthropic.prices]
+"claude-haiku-5-5"  = { input = 0.10, output = 0.50 }
+"claude-sonnet-5-5" = { input = 2.00, output = 10.00 }
+
+# OpenAI model names change often. Set the ones your account has access to.
+[openai.tasks]
+extract_facts     = "gpt-4o-mini"
+assess_indicators = "gpt-4o-mini"
+summarize         = "gpt-4o-mini"
+analyze_coverage  = "gpt-4o"
+qa_agent          = "gpt-4o"
+
+[openai.prices]
+# Left empty on purpose: fill in from your OpenAI pricing page to get cost figures.

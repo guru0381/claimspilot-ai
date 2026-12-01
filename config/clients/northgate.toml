@@ -1,0 +1,53 @@
+# Conservative profile. A carrier that is new to AI assistance, or writes complex risks,
+# starts here: a person confirms the facts and the coverage position on every claim.
+id = "northgate"
+name = "Northgate Specialty"
+description = "Conservative: a person confirms the facts and the coverage position on every claim."
+
+[[checkpoints]]
+stage = "intake"
+mode = "approve"
+approver_role = "Claims Supervisor"
+label = "Text addressed to an AI was found"
+[checkpoints.when]
+flags_any = ["prompt_injection"]
+
+[[checkpoints]]
+stage = "facts"
+mode = "approve"
+approver_role = "Adjuster I"
+label = "Confirm the facts of loss"
+
+[[checkpoints]]
+stage = "coverage"
+mode = "approve"
+approver_role = "Adjuster I"
+label = "Confirm the coverage position"
+
+[[checkpoints]]
+stage = "coverage"
+mode = "approve"
+approver_role = "Adjuster II"
+label = "Estimate above junior authority"
+[checkpoints.when]
+estimate_over = 10000
+
+[[checkpoints]]
+stage = "referral"
+mode = "approve"
+approver_role = "Claims Supervisor"
+label = "SIU referral criteria met"
+
+[[alerts]]
+name = "Potential coverage issue"
+severity = "warning"
+notify_role = "Claims Supervisor"
+[alerts.when]
+determination = ["not_covered"]
+
+[[alerts]]
+name = "Review ran in degraded mode"
+severity = "critical"
+notify_role = "Claims Supervisor"
+[alerts.when]
+degraded = true

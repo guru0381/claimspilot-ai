@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "claimspilot"
+version = "0.2.0"
+description = "ClaimsPilot AI - a governed claims copilot: hybrid RAG over policy forms, a review workflow, guardrails, human approval, tracing and evaluation."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+  "fastapi>=0.115",
+  "uvicorn[standard]>=0.30",
+  "pydantic>=2.7",
+  "pydantic-settings>=2.3",
+  "python-dotenv>=1.0",
+  "numpy>=1.26",
+  "langgraph>=1.0",
+  "anthropic>=0.40",          # the default model provider
+  "psycopg[binary]>=3.2",     # Postgres storage; used only when a database URL is set
+]
+
+[project.optional-dependencies]
+anthropic = []                # kept so older install commands still work; now a core dependency
+openai = ["openai>=1.50"]
+embeddings = ["sentence-transformers>=3.0"]
+dev = ["pytest>=8", "httpx>=0.27", "ruff>=0.6"]
+all = ["claimspilot[openai,dev]"]
+
+[project.scripts]
+claimspilot = "claimspilot.cli:main"
+
+# Hosting on Vercel: the FastAPI app is re-exported by app.py at the project root.
+[tool.vercel]
+entrypoint = "app:app"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E501", "B008"]

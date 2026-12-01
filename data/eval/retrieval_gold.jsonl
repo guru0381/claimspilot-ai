@@ -1,0 +1,48 @@
+{"id": "r01", "query": "The customer hit an elk on a mountain road at night, is that paid under comprehensive?", "forms": ["PA-100"], "relevant": ["PA-100:D.2"]}
+{"id": "r02", "query": "Transmission gave out at 140k miles with no accident involved", "forms": ["PA-100"], "relevant": ["PA-100:D.X1"]}
+{"id": "r03", "query": "Insured was doing paid grocery deliveries through an app when she crashed", "forms": ["PA-100"], "relevant": ["PA-100:D.X2", "PA-100:A.X3"]}
+{"id": "r04", "query": "Car damaged at an autocross event with timed runs", "forms": ["PA-100"], "relevant": ["PA-100:D.X3", "PA-100:A.X5"]}
+{"id": "r05", "query": "Thieves took the custom rims and the lift kit, how much do we owe?", "forms": ["PA-100"], "relevant": ["PA-100:D.X4"]}
+{"id": "r06", "query": "A phone and a set of golf clubs were in the trunk when the car was broken into", "forms": ["PA-100"], "relevant": ["PA-100:D.X5"]}
+{"id": "r07", "query": "The accident happened while on holiday in Cancun", "forms": ["PA-100"], "relevant": ["PA-100:F.1"]}
+{"id": "r08", "query": "How quickly does the insured have to tell the police their car was stolen?", "forms": ["PA-100"], "relevant": ["PA-100:E.2"]}
+{"id": "r09", "query": "Insured listed her car on a peer-to-peer car rental site and the renter wrecked it", "forms": ["PA-100"], "relevant": ["PA-100:D.X7"]}
+{"id": "r10", "query": "When can we call the vehicle a write-off?", "forms": ["PA-100"], "relevant": ["PA-100:D.L3"]}
+{"id": "r11", "query": "Can we go after the at-fault driver's insurer for what we paid?", "forms": ["PA-100"], "relevant": ["PA-100:F.3"]}
+{"id": "r12", "query": "Is the teenage son who was taken off the policy covered when he drives?", "forms": ["PA-100"], "relevant": ["PA-100:F.7"]}
+{"id": "r13", "query": "Does the policy pay for a bus pass or taxi while the stolen car is missing?", "forms": ["PA-100"], "relevant": ["PA-100:D.3"]}
+{"id": "r14", "query": "Passenger broke an arm in the crash, who pays the hospital bill?", "forms": ["PA-100"], "relevant": ["PA-100:B.1"]}
+{"id": "r15", "query": "Other motorist had no insurance at all and our insured was hurt", "forms": ["PA-100"], "relevant": ["PA-100:C.1", "PA-100:C.2"]}
+{"id": "r16", "query": "Insured admits he set his own truck on fire", "forms": ["PA-100"], "relevant": ["PA-100:D.X6", "PA-100:F.2"]}
+{"id": "r17", "query": "Driver was online in the Uber app but had not been matched with anyone yet", "forms": ["PA-100", "PA-220"], "relevant": ["PA-220:1"]}
+{"id": "r18", "query": "Driver was on the way to collect a passenger after accepting the trip", "forms": ["PA-100", "PA-220"], "relevant": ["PA-220:2"]}
+{"id": "r19", "query": "How many days of a hire car will we reimburse and at what daily rate?", "forms": ["PA-100", "PA-210"], "relevant": ["PA-210:1"]}
+{"id": "r20", "query": "Battery died in a parking lot, do we pay for the tow truck?", "forms": ["PA-100", "PA-240"], "relevant": ["PA-240:1"]}
+{"id": "r21", "query": "Premium was not paid and the policy lapsed before the crash", "forms": ["PA-100"], "relevant": ["PA-100:F.5", "PA-100:F.1"]}
+{"id": "r22", "query": "Creek behind the house rose and came in under the door", "forms": ["HO-300"], "relevant": ["HO-300:I.X3"]}
+{"id": "r23", "query": "Toilet and shower drain overflowed with sewage after the city line clogged", "forms": ["HO-300", "HO-410"], "relevant": ["HO-410:1", "HO-300:I.X3"]}
+{"id": "r24", "query": "Dishwasher hose had been leaking slowly behind the wall for most of a year", "forms": ["HO-300"], "relevant": ["HO-300:I.X11"]}
+{"id": "r25", "query": "Washing machine hose burst suddenly and flooded the laundry room", "forms": ["HO-300"], "relevant": ["HO-300:I.P1", "HO-300:I.P2"]}
+{"id": "r26", "query": "Pipes froze at a house nobody had lived in all winter with the heating turned off", "forms": ["HO-300"], "relevant": ["HO-300:I.X12"]}
+{"id": "r27", "query": "House shifted and walls cracked after a landslide on the hill behind it", "forms": ["HO-300"], "relevant": ["HO-300:I.X2"]}
+{"id": "r28", "query": "Squirrels chewed through the attic wiring and insulation", "forms": ["HO-300"], "relevant": ["HO-300:I.X10"]}
+{"id": "r29", "query": "Contractor installed the windows wrong and now they leak", "forms": ["HO-300"], "relevant": ["HO-300:I.X14"]}
+{"id": "r30", "query": "What is the most we pay for a stolen watch that was never itemised?", "forms": ["HO-300"], "relevant": ["HO-300:I.C.S1"]}
+{"id": "r31", "query": "Insured lost a scheduled necklace and has no idea where", "forms": ["HO-300", "HO-420"], "relevant": ["HO-420:1"]}
+{"id": "r32", "query": "Family has to live in a motel while the house is repaired, what do we pay?", "forms": ["HO-300"], "relevant": ["HO-300:I.D"]}
+{"id": "r33", "query": "Mailman slipped on the icy front steps and is suing", "forms": ["HO-300"], "relevant": ["HO-300:II.E", "HO-300:II.F"]}
+{"id": "r34", "query": "Insured runs a paid babysitting service from her home and a kid got hurt", "forms": ["HO-300"], "relevant": ["HO-300:II.X6", "HO-300:II.X1"]}
+{"id": "r35", "query": "Guest was injured at a property the insured rents out on a vacation site most of the year", "forms": ["HO-300"], "relevant": ["HO-300:II.X7"]}
+{"id": "r36", "query": "City requires the whole electrical system be brought up to code after the fire", "forms": ["HO-300"], "relevant": ["HO-300:I.X1"]}
+{"id": "r37", "query": "Roof claim after a hailstorm, which deductible applies?", "forms": ["HO-300"], "relevant": ["HO-300:I.L4"]}
+{"id": "r38", "query": "Insured and our appraiser disagree about the value of the damage, what now?", "forms": ["HO-300"], "relevant": ["HO-300:III.3"]}
+{"id": "r39", "query": "Freezer contents spoiled after the utility company had a blackout", "forms": ["HO-300"], "relevant": ["HO-300:I.X4"]}
+{"id": "r40", "query": "Is old furniture paid at what it costs new or at its depreciated value?", "forms": ["HO-300", "HO-430"], "relevant": ["HO-430:1", "HO-300:I.L3"]}
+{"id": "r41", "query": "Empty house was broken into after sitting unlived-in for three months", "forms": ["HO-300"], "relevant": ["HO-300:I.X13"]}
+{"id": "r42", "query": "Black mould appeared in the wall after a covered pipe burst", "forms": ["HO-300"], "relevant": ["HO-300:I.X16"]}
+{"id": "r43", "query": "How long does the insured have to send in a sworn statement of what was lost?", "forms": ["HO-300"], "relevant": ["HO-300:III.1"]}
+{"id": "r44", "query": "At what dollar amount do I need my supervisor to sign off on a reserve?", "forms": ["CG-100"], "relevant": ["CG-100:G.4"]}
+{"id": "r45", "query": "When should a suspicious claim be sent to the fraud team?", "forms": ["CG-100"], "relevant": ["CG-100:G.5"]}
+{"id": "r46", "query": "Can I turn down a claim on my own?", "forms": ["CG-100"], "relevant": ["CG-100:G.3"]}
+{"id": "r47", "query": "How many days do we have to acknowledge a new claim in writing?", "forms": ["CG-100"], "relevant": ["CG-100:G.1"]}
+{"id": "r48", "query": "Claimant has a lawyer and the injured person is a child, who should handle it?", "forms": ["CG-100"], "relevant": ["CG-100:G.8"]}

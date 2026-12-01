@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 690" width="1520" height="1380" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="13">
+<rect width="760" height="690" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b9b8ad"/></marker></defs>
+<text x="24" y="34" font-size="17" font-weight="700" fill="#1b2420">ClaimsPilot AI: how the main agent reviews a claim</text>
+<text x="24" y="55" font-size="12" fill="#5a665f">The model is used in four steps and controls none of the flow. Nothing is recorded without a person.</text>
+<g fill="none" stroke="#b9b8ad" stroke-width="1.4">
+<path d="M224 112H280" marker-end="url(#a)"/>
+<path d="M480 112H536" marker-end="url(#a)"/>
+<path d="M636 148V176H124V254" marker-end="url(#a)"/>
+<path d="M224 290H252V244H280" marker-end="url(#a)"/>
+<path d="M252 290V336H280" marker-end="url(#a)"/>
+<path d="M480 244H508V290H536" marker-end="url(#a)"/>
+<path d="M636 326V400H124V428" marker-end="url(#a)"/>
+<path d="M224 464H280" marker-end="url(#a)"/>
+<path d="M480 464H536" marker-end="url(#a)"/>
+<path d="M636 500V528H124V556" marker-end="url(#a)"/>
+<path d="M224 592H280" marker-end="url(#a)"/>
+<path d="M480 592H536" marker-end="url(#a)"/>
+<path d="M480 336H508V290"/>
+</g>
+<rect x="24" y="76" width="200" height="72" rx="8" fill="#ffffff" stroke="#b9b8ad" stroke-width="1.25"/>
+<text x="36" y="100" font-weight="700" fill="#1b2420">1. Screen input</text>
+<text x="36" y="117" font-size="11.5" fill="#5a665f">mask personal data, withhold</text>
+<text x="36" y="133" font-size="11.5" fill="#5a665f">text aimed at the AI</text>
+<rect x="280" y="76" width="200" height="72" rx="8" fill="#ffffff" stroke="#b9b8ad" stroke-width="1.25"/>
+<text x="292" y="100" font-weight="700" fill="#1b2420">2. Rule checks</text>
+<text x="292" y="117" font-size="11.5" fill="#5a665f">policy period, coverage,</text>
+<text x="292" y="133" font-size="11.5" fill="#5a665f">driver, authority</text>
+<rect x="536" y="76" width="200" height="72" rx="8" fill="#efeee9" stroke="#b9b8ad" stroke-width="1.25"/>
+<text x="548" y="100" font-weight="700" fill="#1b2420">3. Extract facts</text>
+<text x="548" y="117" font-size="11.5" fill="#5a665f">cause of loss, key facts,</text>
+<text x="548" y="133" font-size="11.5" fill="#5a665f">policy-wording query</text>
+<rect x="24" y="254" width="200" height="72" rx="8" fill="#ffffff" stroke="#b9b8ad" stroke-width="1.25"/>
+<text x="36" y="278" font-weight="700" fill="#1b2420">4. Retrieve clauses</text>
+<text x="36" y="295" font-size="11.5" fill="#5a665f">hybrid search, this policy</text>
+<text x="36" y="311" font-size="11.5" fill="#5a665f">only, plus endorsements</text>
+<rect x="280" y="208" width="200" height="72" rx="8" fill="#efeee9" stroke="#b9b8ad" stroke-width="1.25"/>
+<text x="292" y="232" font-weight="700" fill="#1b2420">5a. Analyze coverage</text>
+<text x="292" y="249" font-size="11.5" fill="#5a665f">one model call per</text>
+<text x="292" y="265" font-size="11.5" fill="#5a665f">exposure, with citations</text>
+<rect x="280" y="300" width="200" height="72" rx="8" fill="#ffffff" stroke="#b9b8ad" stroke-width="1.25"/>
+<text x="292" y="324" font-weight="700" fill="#1b2420">5b. Rule findings</text>
+<text x="292" y="341" font-size="11.5" fill="#5a665f">rules settled it:</text>
+<text x="292" y="357" font-size="11.5" fill="#5a665f">no model call</text>
+<rect x="536" y="254" width="200" height="72" rx="8" fill="#ffffff" stroke="#b9b8ad" stroke-width="1.25"/>
+<text x="548" y="278" font-weight="700" fill="#1b2420">6. Verify citations</text>
+<text x="548" y="295" font-size="11.5" fill="#5a665f">drop quotes not in policy,</text>
+<text x="548" y="311" font-size="11.5" fill="#5a665f">downgrade if none left</text>
+<rect x="24" y="428" width="200" height="72" rx="8" fill="#efeee9" stroke="#b9b8ad" stroke-width="1.25"/>
+<text x="36" y="452" font-weight="700" fill="#1b2420">7. Assess risk</text>
+<text x="36" y="469" font-size="11.5" fill="#5a665f">count fraud-referral</text>
+<text x="36" y="485" font-size="11.5" fill="#5a665f">indicators</text>
+<rect x="280" y="428" width="200" height="72" rx="8" fill="#ffffff" stroke="#b9b8ad" stroke-width="1.25"/>
+<text x="292" y="452" font-weight="700" fill="#1b2420">8. Decision policy</text>
+<text x="292" y="469" font-size="11.5" fill="#5a665f">two or more indicators</text>
+<text x="292" y="485" font-size="11.5" fill="#5a665f">force 'investigate'</text>
+<rect x="536" y="428" width="200" height="72" rx="8" fill="#ffffff" stroke="#b9b8ad" stroke-width="1.25"/>
+<text x="548" y="452" font-weight="700" fill="#1b2420">9. Plan actions</text>
+<text x="548" y="469" font-size="11.5" fill="#5a665f">playbook turns findings</text>
+<text x="548" y="485" font-size="11.5" fill="#5a665f">into proposed activities</text>
+<rect x="24" y="556" width="200" height="72" rx="8" fill="#efeee9" stroke="#b9b8ad" stroke-width="1.25"/>
+<text x="36" y="580" font-weight="700" fill="#1b2420">10. Summarize</text>
+<text x="36" y="597" font-size="11.5" fill="#5a665f">headline and bullets</text>
+<text x="36" y="613" font-size="11.5" fill="#5a665f">for the adjuster</text>
+<rect x="280" y="556" width="200" height="72" rx="8" fill="#ffffff" stroke="#b9b8ad" stroke-width="1.25"/>
+<text x="292" y="580" font-weight="700" fill="#1b2420">Result stored</text>
+<text x="292" y="597" font-size="11.5" fill="#5a665f">review, trace, events;</text>
+<text x="292" y="613" font-size="11.5" fill="#5a665f">activities pending</text>
+<rect x="536" y="556" width="200" height="72" rx="8" fill="#e6eefb" stroke="#2f6fdb" stroke-width="2"/>
+<text x="548" y="580" font-weight="700" fill="#1b2420">Human decision</text>
+<text x="548" y="597" font-size="11.5" fill="#5a665f">adjuster approves or</text>
+<text x="548" y="613" font-size="11.5" fill="#5a665f">rejects; role-checked</text>
+<text x="262" y="198" font-size="11" fill="#5a665f">needs reading</text>
+<text x="262" y="388" font-size="11" fill="#5a665f">settled by rules</text>
+<rect x="24" y="652" width="14" height="14" rx="3" fill="#ffffff" stroke="#b9b8ad" stroke-width="1.25"/><text x="46" y="663" font-size="11.5" fill="#5a665f">code only</text>
+<rect x="130" y="652" width="14" height="14" rx="3" fill="#efeee9" stroke="#b9b8ad" stroke-width="1.25"/><text x="152" y="663" font-size="11.5" fill="#5a665f">uses the model (rules baseline as fallback)</text>
+<rect x="420" y="652" width="14" height="14" rx="3" fill="#e6eefb" stroke="#2f6fdb" stroke-width="2"/><text x="442" y="663" font-size="11.5" fill="#5a665f">human step, outside the agent</text>
+</svg>

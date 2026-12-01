@@ -1,0 +1,64 @@
+# Balanced profile. A person confirms the coverage position only when it matters:
+# an adverse or unsettled position, a large loss, or a degraded run. Everything else
+# flows to the activity approval queue.
+id = "harborline"
+name = "Harborline Mutual"
+description = "Balanced: confirm adverse or unsettled coverage positions, large losses and SIU referrals."
+
+[[checkpoints]]
+stage = "intake"
+mode = "notify"
+label = "Text addressed to an AI was found"
+[checkpoints.when]
+flags_any = ["prompt_injection"]
+
+[[checkpoints]]
+stage = "coverage"
+mode = "approve"
+approver_role = "Adjuster I"
+label = "Adverse or unsettled coverage position"
+[checkpoints.when]
+determination = ["not_covered", "investigate"]
+
+[[checkpoints]]
+stage = "coverage"
+mode = "approve"
+approver_role = "Claims Supervisor"
+label = "Large loss"
+[checkpoints.when]
+estimate_over = 25000
+
+[[checkpoints]]
+stage = "coverage"
+mode = "approve"
+approver_role = "Adjuster I"
+label = "Model fallback during analysis"
+[checkpoints.when]
+degraded = true
+
+[[checkpoints]]
+stage = "referral"
+mode = "approve"
+approver_role = "Claims Supervisor"
+label = "SIU referral criteria met"
+
+[[alerts]]
+name = "Large loss opened"
+severity = "critical"
+notify_role = "Claims Supervisor"
+[alerts.when]
+estimate_over = 100000
+
+[[alerts]]
+name = "Review ran in degraded mode"
+severity = "warning"
+notify_role = "Claims Supervisor"
+[alerts.when]
+degraded = true
+
+[[alerts]]
+name = "Late notice"
+severity = "info"
+notify_role = "Adjuster I"
+[alerts.when]
+flags_any = ["late_notice"]
