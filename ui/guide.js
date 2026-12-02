@@ -119,8 +119,8 @@ async function viewHome() {
   return [
     el("section", { class: "hero" },
       el("div", { class: "hero-copy" },
-        el("h1", { class: "display" }, "A claims copilot that shows its work and waits for a signature."),
-        el("p", { class: "lede" }, "It reads a claim file, finds the policy language that applies, takes a coverage position with quotes you can check, and proposes what to do next. Each insurer decides where a person has to sign before it carries on."),
+        el("h1", { class: "display" }, "An AI agent that reviews insurance claims against the policy."),
+        el("p", { class: "lede" }, "It reads the claim file, finds the policy language that applies, recommends a coverage position backed by verified citations, checks for fraud indicators and proposes the next steps. Adjusters stay in control of every decision."),
         el("div", { class: "row hero-actions" },
           el("a", { class: "btn primary large", href: "#/try" }, "Try a claim"),
           el("a", { class: "btn large", href: "#/claims" }, "Open the console")),
